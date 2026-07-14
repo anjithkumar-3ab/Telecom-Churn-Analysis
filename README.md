@@ -150,27 +150,26 @@ This dashboard helps organizations to:
 
 ---
 
-## 👨‍💻 Author
+# 👨‍💻 Author
+
+## Anjith Kumar Bathala
 
 <p align="left">
 
 <a href="mailto:anjithkumars143@gmail.com">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="28"/>
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
-&nbsp;&nbsp;
 
 <a href="https://www.linkedin.com/in/bathalaanjithkumar">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="28"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-&nbsp;&nbsp;
-
 <a href="https://github.com/anjithkumar-3ab">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="28"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </p>
+
 ---
 
 ## ⭐ If you found this project useful, consider giving it a Star!
