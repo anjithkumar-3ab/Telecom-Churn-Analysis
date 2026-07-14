@@ -150,16 +150,27 @@ This dashboard helps organizations to:
 
 ---
 
-# 👨‍💻 Author
+## 👨‍💻 Author
 
-**Anjith Kumar Bathala**
+<p align="left">
 
-📧 Email: *your-email@example.com*
+<a href="mailto:anjithkumars143@gmail.com">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="28"/>
+</a>
 
-🔗 LinkedIn: *https://linkedin.com/in/your-profile*
+&nbsp;&nbsp;
 
-💻 GitHub: *https://github.com/anjithkumar-3ab*
+<a href="https://www.linkedin.com/in/bathalaanjithkumar">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="28"/>
+</a>
 
+&nbsp;&nbsp;
+
+<a href="https://github.com/anjithkumar-3ab">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="28"/>
+</a>
+
+</p>
 ---
 
 ## ⭐ If you found this project useful, consider giving it a Star!
